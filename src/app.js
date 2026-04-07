@@ -9,8 +9,12 @@ app.use(requestLogger)
 
 const authRoute=require('./routes/auth.route')
 const profileRoute=require('./routes/profile.route')
+const examRoute=require('./routes/exam.route')
+const submissionRoute=require('./routes/submission.route')
 app.use('/api/auth', authRoute);
 app.use('/api/',profileRoute);
+app.use('/api/',examRoute);
+app.use('/api/',submissionRoute);
 app.use(errorHandler)
 
 module.exports = app;
